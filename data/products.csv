@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price
+1,Product 01,Office,17.5
+2,Product 02,Electronics,23.0
+3,Product 03,Home,28.5
+4,Product 04,Office,34.0
+5,Product 05,Electronics,39.5
+6,Product 06,Home,45.0
+7,Product 07,Office,50.5
+8,Product 08,Electronics,56.0
+9,Product 09,Home,61.5
+10,Product 10,Office,67.0
+11,Product 11,Electronics,72.5
+12,Product 12,Home,78.0
+13,Product 13,Office,83.5
+14,Product 14,Electronics,89.0
+15,Product 15,Home,94.5
